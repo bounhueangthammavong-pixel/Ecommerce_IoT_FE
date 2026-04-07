@@ -18,7 +18,7 @@ export default function Authenticate() {
       const authCode = isMatch[1];
 
       fetch(
-        `http://localhost:8080/shopIoT/api/auth/oauth/authorization/google?code=${authCode}`,
+        `http://localhost:8082/shopIoT/api/auth/oauth/authorization/google?code=${authCode}`,
         { method: "POST" }
       )
         .then((response) => {

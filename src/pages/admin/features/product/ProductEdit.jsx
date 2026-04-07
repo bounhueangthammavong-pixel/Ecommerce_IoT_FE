@@ -31,6 +31,7 @@ function brandSelect(brands) {
 }
 
 function convertDetailToArray(details) {
+  if (!details) return [];
   return Object.keys(details).map((option) => ({
     option,
     value: details[option],
